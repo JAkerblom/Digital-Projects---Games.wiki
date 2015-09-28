@@ -1,4 +1,4 @@
 Welcome to the Digital-Projects---Games wiki!
 
 # Linking
-Well now I want to [linking](http://www.google.com) to the other page.
+Well now I want to [linking](https://github.com/JAkerblom/Digital-Projects---Games/wiki/Home---SRS) to the other page.
